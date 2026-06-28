@@ -1,5 +1,18 @@
+# B2B Dashboard UX
 
-# B2B Dashboard UX Case Study
+## Intern Details
+
+- Name: K. Suchitra Reddy
+- Intern ID: CITS3937
+- Duration: 4 Weeks
+
+## Project Name
+
+B2B Dashboard UX
+
+## Project Description
+
+This project focuses on designing a modern Business-to-Business (B2B) Dashboard interface. The dashboard helps businesses monitor analytics, sales, customers, reports, and overall performance through a clean, user-friendly, and responsive interface.
 
 ## Overview
 
@@ -11,16 +24,6 @@ This project presents the UX design process for a modern B2B Dashboard. The goal
 - Iconify
 - Google Fonts
 
-## UX Process
-
-- Problem Statement
-- User Research
-- User Persona
-- User Flow
-- Wireframes
-- Final UI Design
-- Conclusion
-- 
 ## Features
 
 - Modern Dashboard Layout
@@ -30,6 +33,8 @@ This project presents the UX design process for a modern B2B Dashboard. The goal
 - Search Functionality
 - Responsive Dashboard
 - Clean UI
+ ## Outcome
+Designed a clean and modern B2B dashboard with a professional login interface and analytics dashboard, applying UX principles for usability, clarity, and efficient data visualization.
 
 ## Screens
 
